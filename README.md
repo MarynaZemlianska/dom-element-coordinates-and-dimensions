@@ -158,7 +158,7 @@ export function createToast(element) {
 }
 ```
 
-This function takes two parameters:
+This function takes one parameters:
 
 `element` - any DOM element.
 
